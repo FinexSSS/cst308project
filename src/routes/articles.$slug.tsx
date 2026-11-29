@@ -40,7 +40,6 @@ function ArticlePage() {
       Boolean(item.heading),
     );
 
-
   return (
     <div className="min-h-screen">
       <SiteHeader compact />

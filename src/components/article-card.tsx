@@ -38,7 +38,6 @@ export function ArticleCard({ article }: { article: Article }) {
           />
           <p className="apparatus mt-2">{article.readingMinutes} min read</p>
         </div>
-
       </Link>
     </li>
   );

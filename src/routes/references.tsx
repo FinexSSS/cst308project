@@ -40,7 +40,6 @@ function ReferencesPage() {
                 key={entry.text}
                 className="-indent-6 break-words pl-6 text-[1.0625rem] leading-relaxed text-foreground/90"
               >
-
                 {entry.text}
                 {entry.link ? (
                   <>

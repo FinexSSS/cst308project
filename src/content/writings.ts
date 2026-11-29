@@ -29,8 +29,7 @@ export const images = {
 
 export const publication = {
   name: "Shared Traditions in Bangladesh",
-  course:
-    "CST308: Religious Pluralism, Religious Freedom, and Dialogue in the Modern World",
+  course: "CST308: Religious Pluralism, Religious Freedom, and Dialogue in the Modern World",
   byline: "Shahriar Akram | CST308 Individual Project",
   submittedTo: "Nooha Sabanta Maula (NML), Brac University",
   date: "11 September, 2026",

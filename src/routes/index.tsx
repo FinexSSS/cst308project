@@ -59,9 +59,7 @@ function LandingPage() {
       </div>
 
       {/* Screen-reader-only project metadata */}
-      <p className="sr-only">
-        {publication.byline}
-      </p>
+      <p className="sr-only">{publication.byline}</p>
     </main>
   );
 }
